@@ -1,19 +1,114 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recreación · Inicio</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <header>
-      <!-- Tu marca, no la del sitio original -->
-    </header>
-    <main>
-      <!-- Pantalla 1 de 3 -->
-    </main>
-    <footer></footer>
-    <script src="./main.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DeliGo — Pide comida a domicilio en Caracas rápido y sin complicaciones.">
+  <title>DeliGo — Comida a domicilio en minutos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Inicio DeliGo">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </span>
+        <span>DeliGo</span>
+      </a>
+
+      <div class="location-box">
+        <span aria-hidden="true">📍</span>
+        <label for="zone-select" class="sr-only">Zona:</label>
+        <select id="zone-select" aria-label="Seleccionar zona de entrega">
+          <option value="La Candelaria">La Candelaria, Caracas</option>
+          <option value="Chacao">Chacao, Caracas</option>
+          <option value="Altamira">Altamira, Caracas</option>
+          <option value="Las Mercedes">Las Mercedes, Caracas</option>
+        </select>
+      </div>
+
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="restaurantes.html" class="nav-link">Restaurantes</a>
+        <a href="menu.html" class="cart-pill" aria-label="Ver carrito">🛒 Carrito (<span data-cart-count>0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Tu comida favorita en la puerta de tu casa</h1>
+        <p>Explora restaurantes locales, filtra por antojo y arma tu pedido al instante sin registros obligatorios.</p>
+        <form id="hero-search-form" class="search-bar" role="search">
+          <input id="hero-search-input" type="search" placeholder="Busca hamburguesas, pizza, sushi o arepas..."
+            aria-label="Buscar restaurantes o platos">
+          <button type="submit" class="btn-primary">Buscar</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cat-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="cat-heading">Explora por categoría</h2>
+          <a href="restaurantes.html" class="section-link">Ver todas →</a>
+        </div>
+        <div class="categories-grid">
+          <a href="restaurantes.html?cat=Hamburguesas" class="category-card">
+            <span class="category-icon" aria-hidden="true">🍔</span>
+            <span>Hamburguesas</span>
+          </a>
+          <a href="restaurantes.html?cat=Pizza" class="category-card">
+            <span class="category-icon" aria-hidden="true">🍕</span>
+            <span>Pizza</span>
+          </a>
+          <a href="restaurantes.html?cat=Sushi" class="category-card">
+            <span class="category-icon" aria-hidden="true">🍣</span>
+            <span>Sushi</span>
+          </a>
+          <a href="restaurantes.html?cat=Criolla" class="category-card">
+            <span class="category-icon" aria-hidden="true">🫓</span>
+            <span>Criolla</span>
+          </a>
+          <a href="restaurantes.html?cat=Postres" class="category-card">
+            <span class="category-icon" aria-hidden="true">🧁</span>
+            <span>Postres</span>
+          </a>
+          <a href="restaurantes.html?cat=Mexicana" class="category-card">
+            <span class="category-icon" aria-hidden="true">🌮</span>
+            <span>Mexicana</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-heading">Restaurantes destacados cerca de ti</h2>
+          <a href="restaurantes.html" class="section-link">Explorar catálogo completo →</a>
+        </div>
+        <div id="featured-restaurants" class="restaurants-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>DeliGo</strong> — Recreación académica Sprint 1 (HTML, CSS y JS puro). Sin pasarela de pago ni inicio
+        de sesión.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+
 </html>

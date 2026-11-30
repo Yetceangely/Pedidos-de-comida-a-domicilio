@@ -54,9 +54,9 @@
 | Métrica | Sitio original | Mi versión |
 | --- | --- | --- |
 | Rendimiento | 27 | 100 |
-| Accesibilidad | 90 | 96 |
+| Accesibilidad |90 | 96 |
 | Buenas prácticas | 50| 100 |
-![Auditoría Lighthouse](docs/img/09-lighthouse.png)
+![Auditoría Lighthouse] (docs/img/09-lighthouse-deligo.png)| docs\img\09 ligthouse.png |docs\img\09-lighthouse-deligo.png | 
 ## 6. Hallazgos
 
 | # | Hallazgo | Captura |
