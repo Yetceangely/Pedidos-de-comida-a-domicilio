@@ -1,7 +1,7 @@
 {
-  "name": "pedidosya",
+  "name": "DeliGo",
   "version": "0.1.0",
-  "description": "Cola de prioridad de pedidos + seguimiento en vivo con SSE ",
+  "description": " plataforma de delivery y gestión de pedidos para DeliGo",
   "private": true,
   "type": "module",
   "engines": {
