@@ -53,9 +53,9 @@
 
 | Métrica | Sitio original | Mi versión |
 | --- | --- | --- |
-| Rendimiento | 27 | Pendiente |
-| Accesibilidad |90 | Pendiente |
-| Buenas prácticas | 50| Pendiente |
+| Rendimiento | 27 | 100 |
+| Accesibilidad | 90 | 96 |
+| Buenas prácticas | 50| 100 |
 ![Auditoría Lighthouse](docs/img/09-lighthouse.png)
 ## 6. Hallazgos
 
