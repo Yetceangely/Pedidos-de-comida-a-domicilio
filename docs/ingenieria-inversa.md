@@ -1,10 +1,10 @@
 # Ingeniería inversa · <pedidosya>
 
-> Historia H1.1. Estudia el sitio con las DevTools del navegador (F12) y documenta al menos
-> 10 hallazgos con capturas. Guarda las capturas en `docs/img/`.
+ Historia H1.1. Estudia el sitio con las DevTools del navegador (F12) y documenta al menos
+ 10 hallazgos con capturas. Guarda las capturas en `docs/img/`.
 
-> Reglas: se recrea la experiencia, no la marca. No descargues sus archivos; no recrees
-> pantallas de inicio de sesión ni de pago.
+ Reglas: se recrea la experiencia, no la marca. No descargues sus archivos; no recrees
+ pantallas de inicio de sesión ni de pago.
 
 ## 1. Estructura (pestaña Elements)
 
@@ -15,13 +15,13 @@
 
 | Elemento | Valor |
 | --- | --- |
-| Color principal | | Rojo|/Fosforescente (#E61937 o similar de la marca) 
-| Color de fondo | |   Blanco (#FFFFFF) y gris muy claro (#F8F9FA)  
-| Tipografía de títulos | | TT Commons Pro (Sans-serif)  
-| Tipografía de texto | | TT Commons Pro (Sans-serif secundaria)
-| Tamaño base del texto | |12px (o 14px según el viewport)
-| Espaciado típico | | Múltiplos de 8px (padding/margin: 8px, 16px, 24px)
-| Radio de bordes | | border-radius: 12px a 16px en tarjetas
+| Color principal |  Rojo|/Fosforescente (#E61937 o similar de la marca) 
+| Color de fondo |   Blanco (#FFFFFF) y gris muy claro (#F8F9FA)  
+| Tipografía de títulos |  TT Commons Pro (Sans-serif)  
+| Tipografía de texto | TT Commons Pro (Sans-serif secundaria)
+| Tamaño base del texto | 12px (o 14px según el viewport)
+| Espaciado típico |  Múltiplos de 8px (padding/margin: 8px, 16px, 24px)
+| Radio de bordes |  border-radius: 12px a 16px en tarjetas
 
 ## 3. Red (pestaña Network → Fetch/XHR)
 
