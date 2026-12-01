@@ -77,6 +77,7 @@
 | 9 | Aplicación de border-radius consistente en UI | ![Border radius](img/09-border-radius.png) |
 | 10 | Disparo de eventos de telemetría en segundo plano | ![Telemetría](img/10-telemetria.png) |
 
+
 ## 7. Tres mejoras que hice en mi versión (H1.3)
 
 1.Implementación estricta de etiquetas semánticas (article, section) en todas las tarjetas de restaurantes para mejorar la accesibilidad web.
