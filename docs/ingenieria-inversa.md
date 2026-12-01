@@ -1,10 +1,10 @@
 # Ingeniería inversa · <pedidosya>
 
-> Historia H1.1. Estudia el sitio con las DevTools del navegador (F12) y documenta al menos
-> 10 hallazgos con capturas. Guarda las capturas en `docs/img/`.
+ Historia H1.1. Estudia el sitio con las DevTools del navegador (F12) y documenta al menos
+ 10 hallazgos con capturas. Guarda las capturas en `docs/img/`.
 
-> Reglas: se recrea la experiencia, no la marca. No descargues sus archivos; no recrees
-> pantallas de inicio de sesión ni de pago.
+ Reglas: se recrea la experiencia, no la marca. No descargues sus archivos; no recrees
+ pantallas de inicio de sesión ni de pago.
 
 ## 1. Estructura (pestaña Elements)
 
@@ -56,8 +56,11 @@
 | Rendimiento | 27 | 100 |
 | Accesibilidad |90 | 96 |
 | Buenas prácticas | 50| 100 |
+ fix/imagenes-lighthouse
  | Auditoría Lighthouse |![Sitio original](img/img/09-lighthouse.png) |![Mi versión](img/09-lighthouse-deligo.png) |
 
+
+ | Auditoría Lighthouse | ![Sitio original](img/img/09-lighthouse.png) | ![Mi versión](img/09-lighthouse-deligo.png) |
 ## 6. Hallazgos
 
 | # | Hallazgo | Captura |
