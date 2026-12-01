@@ -1,10 +1,10 @@
 # Ingeniería inversa · <pedidosya>
 
-> Historia H1.1. Estudia el sitio con las DevTools del navegador (F12) y documenta al menos
-> 10 hallazgos con capturas. Guarda las capturas en `docs/img/`.
+ Historia H1.1. Estudia el sitio con las DevTools del navegador (F12) y documenta al menos
+ 10 hallazgos con capturas. Guarda las capturas en `docs/img/`.
 
-> Reglas: se recrea la experiencia, no la marca. No descargues sus archivos; no recrees
-> pantallas de inicio de sesión ni de pago.
+ Reglas: se recrea la experiencia, no la marca. No descargues sus archivos; no recrees
+ pantallas de inicio de sesión ni de pago.
 
 ## 1. Estructura (pestaña Elements)
 
@@ -15,13 +15,13 @@
 
 | Elemento | Valor |
 | --- | --- |
-| Color principal | | Rojo|/Fosforescente (#E61937 o similar de la marca) 
-| Color de fondo | |   Blanco (#FFFFFF) y gris muy claro (#F8F9FA)  
-| Tipografía de títulos | | TT Commons Pro (Sans-serif)  
-| Tipografía de texto | | TT Commons Pro (Sans-serif secundaria)
-| Tamaño base del texto | |12px (o 14px según el viewport)
-| Espaciado típico | | Múltiplos de 8px (padding/margin: 8px, 16px, 24px)
-| Radio de bordes | | border-radius: 12px a 16px en tarjetas
+| Color principal |  Rojo|/Fosforescente (#E61937 o similar de la marca) |
+| Color de fondo |   Blanco (#FFFFFF) y gris muy claro (#F8F9FA) | 
+| Tipografía de títulos |  TT Commons Pro (Sans-serif) | 
+| Tipografía de texto |  TT Commons Pro (Sans-serif secundaria) |
+| Tamaño base del texto |  12px (o 14px según el viewport) |
+| Espaciado típico |  Múltiplos de 8px (padding/margin: 8px, 16px, 24px) |
+| Radio de bordes |  border-radius: 12px a 16px en tarjetas |
 
 ## 3. Red (pestaña Network → Fetch/XHR)
 
@@ -56,20 +56,25 @@
 | Rendimiento | 27 | 100 |
 | Accesibilidad |90 | 96 |
 | Buenas prácticas | 50| 100 |
+ fix/imagenes-lighthouse
+ | Auditoría Lighthouse |![Sitio original](img/img/09-lighthouse.png) |![Mi versión](img/09-lighthouse-deligo.png) |
+
+
  | Auditoría Lighthouse | ![Sitio original](img/img/09-lighthouse.png) | ![Mi versión](img/09-lighthouse-deligo.png) |
 ## 6. Hallazgos
 
 | # | Hallazgo | Captura |
 | --- | --- | --- |
-  1  Uso de contenedores genéricos en lugar de etiquetas semánticas	
-  2 Implementación de CSS Grid para grilla de restaurantes	
-  3	Tipografía corporativa TT Commons Pro	
-  4	Carga asíncrona de datos mediante peticiones XHR/Fetch	
-  6	Uso de cookies de sesión para retención de mercado	
-  7  	Optimización de imágenes mediante formatos modernos WebP	
-  8	Comportamiento sticky del header durante el scroll	
-  9	Aplicación de border-radius consistente en UI	
-10	Disparo de eventos de telemetría en segundo plano 
+| 1 | Uso de contenedores genéricos en lugar de etiquetas semánticas | ![Contenedores genéricos](img/01-contenedores-div.png) |
+| 2 | Implementación de CSS Grid para grilla de restaurantes | ![CSS Grid](img/02-css-grid.png) |
+| 3 | Tipografía corporativa TT Commons Pro | ![Tipografía](img/03-tipografia.png) |
+| 4 | Carga asíncrona de datos mediante peticiones XHR/Fetch | ![Network XHR](img/04-network-xhr.png) |
+| 5 | Persistencia del carrito y dirección en Local Storage | ![Local Storage](img/05-local-storage.png) |
+| 6 | Uso de cookies de sesión para retención de mercado | ![Cookies](img/06-cookies.png) |
+| 7 | Optimización de imágenes mediante formatos modernos WebP | ![Imágenes WebP](img/07-imagenes-webp.png) |
+| 8 | Comportamiento sticky del header durante el scroll | ![Header sticky](img/08-header-sticky.png) |
+| 9 | Aplicación de border-radius consistente en UI | ![Border radius](img/09-border-radius.png) |
+| 10 | Disparo de eventos de telemetría en segundo plano | ![Telemetría](img/10-telemetria.png) |
 
 ## 7. Tres mejoras que hice en mi versión (H1.3)
 
