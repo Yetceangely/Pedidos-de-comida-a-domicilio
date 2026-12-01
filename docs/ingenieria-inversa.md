@@ -15,13 +15,13 @@
 
 | Elemento | Valor |
 | --- | --- |
-| Color principal |  Rojo|/Fosforescente (#E61937 o similar de la marca) 
-| Color de fondo |   Blanco (#FFFFFF) y gris muy claro (#F8F9FA)  
-| Tipografía de títulos |  TT Commons Pro (Sans-serif)  
-| Tipografía de texto | TT Commons Pro (Sans-serif secundaria)
-| Tamaño base del texto | 12px (o 14px según el viewport)
-| Espaciado típico |  Múltiplos de 8px (padding/margin: 8px, 16px, 24px)
-| Radio de bordes |  border-radius: 12px a 16px en tarjetas
+| Color principal |  Rojo|/Fosforescente (#E61937 o similar de la marca) |
+| Color de fondo |   Blanco (#FFFFFF) y gris muy claro (#F8F9FA) | 
+| Tipografía de títulos |  TT Commons Pro (Sans-serif) | 
+| Tipografía de texto |  TT Commons Pro (Sans-serif secundaria) |
+| Tamaño base del texto |  12px (o 14px según el viewport) |
+| Espaciado típico |  Múltiplos de 8px (padding/margin: 8px, 16px, 24px) |
+| Radio de bordes |  border-radius: 12px a 16px en tarjetas |
 
 ## 3. Red (pestaña Network → Fetch/XHR)
 
@@ -56,8 +56,11 @@
 | Rendimiento | 27 | 100 |
 | Accesibilidad |90 | 96 |
 | Buenas prácticas | 50| 100 |
- | Auditoría Lighthouse | ![Sitio original](img/img/09-lighthouse.png) | ![Mi versión](img/09-lighthouse-deligo.png) |
+ fix/imagenes-lighthouse
+ | Auditoría Lighthouse |![Sitio original](img/img/09-lighthouse.png) |![Mi versión](img/09-lighthouse-deligo.png) |
 
+
+ | Auditoría Lighthouse | ![Sitio original](img/img/09-lighthouse.png) | ![Mi versión](img/09-lighthouse-deligo.png) |
 ## 6. Hallazgos
 
 | # | Hallazgo | Captura |
