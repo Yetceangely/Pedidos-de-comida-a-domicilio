@@ -68,8 +68,7 @@ Cada funcionalidad del alcance será una carpeta en `src/`. Nómbralas en inglé
 
 ## 8. Modelo de datos
 
-Diagrama entidad-relación y tablas PostgreSQL con tipos, claves y restricciones.
-GitHub dibuja diagramas Mermaid;
+Diagrama entidad-relación y tablas PostgreSQL con tipos, claves y restricciones (mínimo 5 tablas y relación muchos a muchos entre `PEDIDO` y `PRODUCTO` resuelta mediante `DETALLE_PEDIDO`):
 
 ```mermaid
 erDiagram
@@ -83,43 +82,59 @@ erDiagram
 
     USUARIO {
         int id PK
-        text nombre
-        text email
-        text rol
+        varchar nombre "NOT NULL"
+        varchar email UK "UNIQUE, NOT NULL"
+        varchar password_hash "NOT NULL"
+        varchar rol "CHECK (cliente, repartidor, admin)"
+        varchar direccion
+        timestamptz creado_en "DEFAULT NOW()"
     }
+
     RESTAURANTE {
         int id PK
-        text nombre
-        text direccion
+        varchar nombre "NOT NULL"
+        varchar categoria "NOT NULL"
+        varchar direccion "NOT NULL"
+        decimal calificacion "CHECK (0 a 5)"
+        boolean activo "DEFAULT true"
+        timestamptz creado_en "DEFAULT NOW()"
     }
+
     PRODUCTO {
         int id PK
-        int restaurante_id FK
-        text nombre
-        decimal precio
+        int restaurante_id FK "NOT NULL"
+        varchar nombre "NOT NULL"
+        text descripcion
+        decimal precio "CHECK (precio > 0)"
+        boolean disponible "DEFAULT true"
+        timestamptz creado_en "DEFAULT NOW()"
     }
+
     PEDIDO {
         int id PK
-        int usuario_id FK
-        int restaurante_id FK
-        text estado
-        timestamptz creado_en
+        int usuario_id FK "NOT NULL"
+        int restaurante_id FK "NOT NULL"
+        varchar estado "CHECK (pendiente, preparando, en_camino, entregado, cancelado)"
+        int prioridad "CHECK (prioridad >= 1)"
+        decimal total "CHECK (total >= 0)"
+        timestamptz creado_en "DEFAULT NOW()"
     }
+
     DETALLE_PEDIDO {
         int id PK
-        int pedido_id FK
-        int producto_id FK
-        int cantidad
-        decimal subtotal
+        int pedido_id FK "NOT NULL"
+        int producto_id FK "NOT NULL"
+        int cantidad "CHECK (cantidad > 0)"
+        decimal subtotal "CHECK (subtotal >= 0)"
     }
+
     ENTREGA {
         int id PK
-        int pedido_id FK
-        int repartidor_id FK
-        text estado_envio
-        timestamptz actualizado_en
+        int pedido_id FK "UNIQUE, NOT NULL"
+        int repartidor_id FK "NOT NULL"
+        varchar estado_envio "CHECK (asignado, recogido, en_ruta, entregado)"
+        timestamptz actualizado_en "DEFAULT NOW()"
     }
-```
 
 ## 9. Reto técnico distintivo
 
