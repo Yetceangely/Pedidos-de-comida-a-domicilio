@@ -7,6 +7,8 @@ import express, { type ErrorRequestHandler } from 'express';
 import { ZodError } from 'zod';
 import type { Pool } from '../shared/db.ts';
 import { logger } from '../shared/logger.ts';
+import { createOrderRepository } from '../orders/order.repository.ts';
+import { createOrderRouter } from '../orders/order.routes.ts';
 import { createTaskRepository } from '../tasks/task.repository.ts';
 import { createTaskRouter } from '../tasks/task.routes.ts';
 
@@ -36,8 +38,9 @@ export function createApp({ pool }: { pool: Pool }) {
     res.json({ status: 'ok' });
   });
 
-  // Una línea por funcionalidad. Cuando agregues src/sales, aquí va /api/sales.
+  // Una línea por funcionalidad.
   app.use('/api/tasks', createTaskRouter(createTaskRepository(pool)));
+  app.use('/api/orders', createOrderRouter(createOrderRepository(pool)));
 
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'Ruta no encontrada' });
