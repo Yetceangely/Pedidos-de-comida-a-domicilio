@@ -1,28 +1,77 @@
-// Historia H3.1 · Lista doblemente enlazada. Escríbela a mano (sin IA que la genere).
-// Cada nodo conoce a su anterior y a su siguiente. Úsala para el historial o la
-// secuencia de tu producto (ej.: cola de reproducción, historial de un paciente).
-//
-// Pista: guarda referencias a `head` (primero) y `tail` (último) y un contador.
-// Completa los métodos y activa las pruebas en tests/unit/structures.test.ts.
+export class ListNode<T> {
+    public value: T;
+    public next: ListNode<T> | null = null;
+    public prev: ListNode<T> | null = null;
 
-export class DoublyLinkedList<T> {
-  append(_value: T): void {
-    throw new Error('Pendiente: H3.1');
-  }
+    constructor(value: T) {
+        this.value = value;
+    }
+}
 
-  prepend(_value: T): void {
-    throw new Error('Pendiente: H3.1');
-  }
+export class LinkedList<T> {
+    private head: ListNode<T> | null = null;
+    private tail: ListNode<T> | null = null;
+    private length = 0;
 
-  removeAt(_index: number): T | undefined {
-    throw new Error('Pendiente: H3.1');
-  }
+    get size(): number {
+        return this.length;
+    }
 
-  get size(): number {
-    throw new Error('Pendiente: H3.1');
-  }
+    append(value: T): void {
+        const newNode = new ListNode(value);
+        if (!this.tail) {
+            this.head = newNode;
+            this.tail = newNode;
+        } else {
+            newNode.prev = this.tail;
+            this.tail.next = newNode;
+            this.tail = newNode;
+        }
+        this.length++;
+    }
 
-  toArray(): T[] {
-    throw new Error('Pendiente: H3.1');
-  }
+    prepend(value: T): void {
+        const newNode = new ListNode(value);
+        if (!this.head) {
+            this.head = newNode;
+            this.tail = newNode;
+        } else {
+            newNode.next = this.head;
+            this.head.prev = newNode;
+            this.head = newNode;
+        }
+        this.length++;
+    }
+
+    remove(value: T): boolean {
+        let current = this.head;
+        while (current) {
+            if (current.value === value) {
+                if (current.prev) {
+                    current.prev.next = current.next;
+                } else {
+                    this.head = current.next;
+                }
+                if (current.next) {
+                    current.next.prev = current.prev;
+                } else {
+                    this.tail = current.prev;
+                }
+                this.length--;
+                return true;
+            }
+            current = current.next;
+        }
+        return false;
+    }
+
+    toArray(): T[] {
+        const result: T[] = [];
+        let current = this.head;
+        while (current) {
+            result.push(current.value);
+            current = current.next;
+        }
+        return result;
+    }
 }
