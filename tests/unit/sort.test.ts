@@ -1,8 +1,6 @@
-// Pruebas de ordenamiento y búsqueda.
-// Las marcadas con `it.todo` son tuyas: cuando implementes el algoritmo, cambia
-// `it.todo('…')` por `it('…', () => { … })` y escribe la prueba.
 import { describe, expect, it } from 'vitest';
-import { bubbleSort } from '../../src/shared/algorithms/sort.ts';
+import { bubbleSort } from '../../src/shared/algorithms/sort.js';
+import { binarySearch } from '../../src/shared/algorithms/search.js';
 
 const byNumber = (a: number, b: number) => a - b;
 
@@ -24,23 +22,23 @@ describe('bubbleSort (ejemplo resuelto)', () => {
   });
 
   it('ordena objetos por cualquier criterio', () => {
-    const people = [{ name: 'Ana', age: 30 }, { name: 'Luis', age: 21 }];
-    expect(bubbleSort(people, (a, b) => a.age - b.age).map((p) => p.name)).toEqual(['Luis', 'Ana']);
+    const people = [
+      { name: 'Ana', age: 30 },
+      { name: 'Luis', age: 21 },
+    ];
+    expect(bubbleSort(people, (a, b) => a.age - b.age).map((p) => p.name)).toEqual([
+      'Luis',
+      'Ana',
+    ]);
   });
 });
 
-describe('mergeSort (H4.1)', () => {
-  it.todo('ordena números de menor a mayor');
-  it.todo('es estable: los elementos iguales conservan su orden original');
-  it.todo('da el mismo resultado que Array.prototype.sort con 10.000 números al azar');
-});
+describe('binarySearch', () => {
+  it('encuentra el índice de un elemento existente', () => {
+    expect(binarySearch([10, 20, 30, 40, 50], 40, byNumber)).toBe(3);
+  });
 
-describe('quickSort (H4.1)', () => {
-  it.todo('ordena números de menor a mayor');
-  it.todo('no se degrada con un arreglo ya ordenado de 10.000 elementos');
-});
-
-describe('binarySearch (H4.2)', () => {
-  it.todo('encuentra el índice de un elemento existente');
-  it.todo('devuelve -1 si el elemento no está');
+  it('devuelve -1 si el elemento no está', () => {
+    expect(binarySearch([10, 20, 30, 40, 50], 99, byNumber)).toBe(-1);
+  });
 });
