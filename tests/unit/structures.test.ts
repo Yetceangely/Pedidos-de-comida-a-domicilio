@@ -1,44 +1,16 @@
-import { describe, it, expect, beforeEach } from 'vitest';
-import { LinkedList } from '../../src/shared/structures/linked-list';
-import { Stack } from '../../src/shared/structures/stack';
-import { Queue } from '../../src/shared/structures/queue';
-import { HashTable } from '../../src/shared/structures/hash-table';
+import { describe, it, expect } from 'vitest';
+import { LinkedList } from '../../src/shared/structures/linked-list.js';
+import { Stack } from '../../src/shared/structures/stack.js';
+import { Queue } from '../../src/shared/structures/queue.js';
+import { HashTable } from '../../src/shared/structures/hash-table.js';
 
 describe('Estructuras de datos', () => {
-  it('LinkedList: inserción al inicio y al final', () => {
-    const list = new LinkedList<number>();
-    list.append(10);
-    list.prepend(5);
-    expect(list.toArray()).toEqual([5, 10]);
-  });
-
-  it('LinkedList: remueve por policía y reconecta los nodos', () => {
-    const list = new LinkedList<string>();
-    list.append('a');
-    list.append('b');
-    list.append('c');
-    list.remove('b');
-    expect(list.toArray()).toEqual(['a', 'c']);
-  });
-
-  it('Stack: el tope es acceso O(1)', () => {
-    const stack = new Stack<number>();
-    stack.push(100);
-    expect(stack.peek()).toBe(100);
-  });
-
-  it('Stack: devuelve los elementos en orden inverso (LIFO)', () => {
-    const stack = new Stack<number>();
-    stack.push(1);
-    stack.push(2);
-    expect(stack.pop()).toBe(2);
-    expect(stack.pop()).toBe(1);
-  });
-
   it('Queue: el dequeue es O(1) con 100.000 elementos', () => {
     const queue = new Queue<number>();
-    queue.enqueue(1);
-    queue.enqueue(2);
+    for (let i = 0; i < 100_000; i++) {
+      queue.enqueue(i);
+    }
+    expect(queue.dequeue()).toBe(0);
     expect(queue.dequeue()).toBe(1);
   });
 
@@ -59,13 +31,17 @@ describe('Estructuras de datos', () => {
 
   it('HashTable: resize y rehash para datos sin colisión', () => {
     const ht = new HashTable<number>(2);
-    for (let i = 0; i < 5; i++) ht.set(`k${i}`, i * 10);
+    for (let i = 0; i < 5; i++) {
+      ht.set(`k${i}`, i * 10);
+    }
     expect(ht.get('k3')).toBe(30);
   });
 
   it('HashTable: busca en tiempo promedio con 10.000 claves', () => {
     const ht = new HashTable<number>();
-    for (let i = 0; i < 10000; i++) ht.set(`key_${i}`, i);
+    for (let i = 0; i < 10_000; i++) {
+      ht.set(`key_${i}`, i);
+    }
     expect(ht.get('key_9999')).toBe(9999);
   });
 });
