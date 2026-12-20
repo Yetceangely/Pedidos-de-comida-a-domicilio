@@ -1,6 +1,4 @@
 import { describe, it, expect } from 'vitest';
-import { LinkedList } from '../../src/shared/structures/linked-list.js';
-import { Stack } from '../../src/shared/structures/stack.js';
 import { Queue } from '../../src/shared/structures/queue.js';
 import { HashTable } from '../../src/shared/structures/hash-table.js';
 

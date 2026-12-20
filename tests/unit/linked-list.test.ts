@@ -4,8 +4,7 @@ import {
     expect,
     beforeEach,
 } from 'vitest';
-import { LinkedList } from '../../src/shared/structures/linked-list';
-
+import { LinkedList } from "../../src/shared/structures/linked-list.js";
 describe('LinkedList', () => {
     let list: LinkedList<number>;
 
